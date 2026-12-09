@@ -1,7 +1,7 @@
 # 灵动岛 · Windows 硬件状态悬浮条
 
-> [!WARNING]
-> 本版灵动岛因性能及代码可维护性问题已停止维护，我们不推荐用户使用此版本灵动岛。我们推荐用户使用 WPF 重构版灵动岛 [PidanUI-Hardware-Dynamic-Island-DotNet](https://github.com/PidanUI-Team/PidanUI-Hardware-Dynamic-Island-DotNet)，它不仅性能更强，而且视觉效果也更加完善。
+> [!IMPORTANT]
+> 本版灵动岛因性能及代码可维护性问题已停止维护，我们不推荐用户使用此版本灵动岛。我们推荐用户使用 WPF 重构版灵动岛 [PidanUI-Hardware-Dynamic-Island-DotNet](https://github.com/PidanUI-Team/PidanUI-Hardware-Dynamic-Island-DotNet)，它不仅性能更强（内存占用暴降至 40 MB），而且视觉效果也更加完善。
 
 一个贴在屏幕顶部中央的「灵动岛」式硬件监控：一条**细长**的胶囊，CPU / 内存 / GPU / 磁盘 / 网速一屏全显示（有电池的机器还会多一列电量），不展开、不收起，每项左边一个小圆环显示占用比例。
 
@@ -233,7 +233,7 @@ python 素材\make_photos.py
 
 ## 版权说明
 
-- 代码（`dynamic_island.py`、`dyanmic_island_modules/`、`启动灵动岛.bat`、README 等）按 **MIT** 许可发布，见 `LICENSE`。
+- 代码（`dynamic_island.py`、`dyanmic_island_modules/`、`启动灵动岛.bat`、README 等）按 **GPL v3** 许可发布，见 `LICENSE`。
 - `素材/` 里的蛋仔头像、齿轮贴纸、派对横幅原图来自《蛋仔派对》，**版权归网易所有**，这里仅作为个人学习与界面风格的参考素材收录。若你要二次分发或商用，请自行替换成自己拥有版权的图片（`assets/` 里对应的 `.png` 文件换成新图即可）。
 - `carousel/` 与 `素材/轮换原图/` 里的宣传图同样来自《蛋仔派对》，**版权归网易所有**，只在本机当桌面挂件用；分发仓库时请把 `carousel/` 换成你自己的图（程序会自动读取，不需要改代码）。
 - 程序与网易、字节跳动均无关联，是一个独立的个人开源项目。
