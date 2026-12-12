@@ -1,7 +1,7 @@
 # 灵动岛 · Windows 硬件状态悬浮条
 
 > [!IMPORTANT]
-> 本版灵动岛因性能及代码可维护性问题已停止维护，我们不推荐用户使用此版本灵动岛。我们推荐用户使用 WPF 重构版灵动岛 [PidanUI-Hardware-Dynamic-Island-DotNet](https://github.com/PidanUI-Team/PidanUI-Hardware-Dynamic-Island-DotNet)，它不仅性能更强（内存占用暴降至 40 MB），而且视觉效果也更加完善。
+> 本版灵动岛因性能及代码可维护性问题已~~停止维护~~，我们不推荐用户使用此版本灵动岛。我们推荐用户使用 WPF 重构版灵动岛 [PidanUI-Hardware-Dynamic-Island-DotNet](https://github.com/PidanUI-Team/PidanUI-Hardware-Dynamic-Island-DotNet)，它不仅性能更强（内存占用暴降至 40 MB），而且视觉效果也更加完善。
 
 一个贴在屏幕顶部中央的「灵动岛」式硬件监控：一条**细长**的胶囊，CPU / 内存 / GPU / 磁盘 / 网速一屏全显示（有电池的机器还会多一列电量），不展开、不收起，每项左边一个小圆环显示占用比例。
 
